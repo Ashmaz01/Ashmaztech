@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "ilmuhub",
+    "name": "IlmuHub",
+    "visible": true,
+    "highlight": true,
+    "order": 1,
+    "status": "almost",
+    "platform": "Android, Web",
+    "mockup": "ilmuhub",
+    "accent": "#0E4641",
+    "category": { "en": "Community", "ms": "Komuniti" },
+    "tagline": { "en": "Find kuliah and mosques near you", "ms": "Cari kuliah dan masjid berdekatan anda" },
+    "summary": {
+      "en": "IlmuHub shows what kuliah are on, where, when and by whom, listed by the mosques themselves. It starts in Johor Bahru, needs no account and carries no ads.",
+      "ms": "IlmuHub menunjukkan kuliah apa yang ada, di mana, bila dan oleh siapa, disenaraikan sendiri oleh pihak masjid. Bermula di Johor Bahru, tanpa perlu akaun dan tanpa iklan."
+    },
+    "audience": { "en": "For jemaah and mosque committees", "ms": "Untuk jemaah dan AJK masjid" },
+    "features": [
+      { "en": "Kuliah near you, by day, place and speaker", "ms": "Kuliah berdekatan, ikut hari, tempat dan penceramah" },
+      { "en": "Prayer times, qibla and daily ibadah tools", "ms": "Waktu solat, kiblat dan alat ibadah harian" },
+      { "en": "Mosques list their own programmes for free", "ms": "Masjid senaraikan program sendiri secara percuma" },
+      { "en": "Large text and a choice of language from the first launch", "ms": "Teks besar dan pilihan bahasa sejak mula dibuka" },
+      { "en": "No account needed and no adverts", "ms": "Tak perlu akaun dan tiada iklan" }
+    ],
+    "links": [
+      { "label": { "en": "Find kuliah near you", "ms": "Cari kuliah berdekatan" }, "url": "https://ilmuhub.ashmaz.app/", "primary": true },
+      { "label": { "en": "List your mosque", "ms": "Daftar masjid anda" }, "url": "https://ilmuhubadmin.ashmaz.app/mosque/join" },
+      { "label": { "en": "Android app (beta)", "ms": "App Android (beta)" }, "url": "https://ilmuhub.ashmaz.app/app" }
+    ],
+    "privacy": "https://ilmuhub.ashmaz.app/privacy"
+  },
+  {
+    "slug": "sewatrack",
+    "name": "SewaTrack",
+    "visible": true,
+    "highlight": false,
+    "order": 2,
+    "status": "live",
+    "platform": "Web",
+    "mockup": "sewatrack",
+    "accent": "#1B4080",
+    "category": { "en": "Property", "ms": "Hartanah" },
+    "tagline": { "en": "Know who has paid rent, without reading bank statements", "ms": "Tahu siapa dah bayar sewa, tanpa semak penyata bank" },
+    "summary": {
+      "en": "Tenants upload their payment receipt, you approve it, and SewaTrack keeps the balance for every house and shop. Arrears and monthly income are always one screen away.",
+      "ms": "Penyewa muat naik resit bayaran, anda sahkan, dan SewaTrack kira baki untuk setiap rumah dan kedai. Tunggakan dan pendapatan bulanan sentiasa di satu skrin."
+    },
+    "audience": { "en": "For landlords with houses and shops to rent", "ms": "Untuk tuan rumah yang ada rumah dan kedai sewa" },
+    "features": [
+      { "en": "Tenants upload receipts; you approve or reject with a reason", "ms": "Penyewa muat naik resit; anda sahkan atau tolak dengan sebab" },
+      { "en": "Arrears for every unit at a glance", "ms": "Tunggakan setiap unit dalam sekali pandang" },
+      { "en": "Monthly income per property and shop", "ms": "Pendapatan bulanan ikut rumah dan kedai" },
+      { "en": "Each tenant sees only their own unit", "ms": "Setiap penyewa nampak unit sendiri sahaja" },
+      { "en": "Reminders in the app and by email, plus Excel export", "ms": "Peringatan dalam app dan e-mel, serta eksport Excel" }
+    ],
+    "links": [],
+    "privacy": null
+  },
+  {
+    "slug": "emarstay",
+    "name": "Emarstay",
+    "visible": true,
+    "highlight": false,
+    "order": 3,
+    "status": "live",
+    "platform": "Web",
+    "mockup": "emarstay",
+    "accent": "#1F8A93",
+    "category": { "en": "Hospitality", "ms": "Penginapan" },
+    "tagline": { "en": "Direct bookings for homestays, without the marketplace", "ms": "Tempahan terus untuk homestay, tanpa marketplace" },
+    "summary": {
+      "en": "Emarstay gives a homestay its own booking site with a live calendar and an owner panel. It runs Sky28 @ Sireh Residence today.",
+      "ms": "Emarstay beri homestay laman tempahan sendiri dengan kalendar terkini dan panel pemilik. Ia menjalankan Sky28 @ Sireh Residence hari ini."
+    },
+    "audience": { "en": "For homestay and short-stay owners", "ms": "Untuk pemilik homestay dan penginapan jangka pendek" },
+    "features": [
+      { "en": "Your own booking page with photos and a live calendar", "ms": "Laman tempahan sendiri dengan gambar dan kalendar terkini" },
+      { "en": "Owner panel for bookings and dates", "ms": "Panel pemilik untuk tempahan dan tarikh" },
+      { "en": "Booking confirmations by email", "ms": "Pengesahan tempahan melalui e-mel" },
+      { "en": "Optional full service: marketing, guest handling and cleaner coordination", "ms": "Pilihan servis penuh: pemasaran, urusan tetamu dan penyelarasan pencuci" }
+    ],
+    "links": [
+      { "label": { "en": "See Sky28 @ Sireh", "ms": "Lihat Sky28 @ Sireh" }, "url": "https://sky28-sireh.vercel.app/", "primary": true }
+    ],
+    "privacy": null
+  },
+  {
+    "slug": "darkpace",
+    "name": "DarkPace",
+    "visible": true,
+    "highlight": false,
+    "order": 4,
+    "status": "beta",
+    "platform": "Android, Web",
+    "mockup": "darkpace",
+    "accent": "#3B2A6B",
+    "category": { "en": "Fitness", "ms": "Kecergasan" },
+    "tagline": { "en": "Run. Level up. Dominate.", "ms": "Lari. Naik level. Kuasai." },
+    "summary": {
+      "en": "DarkPace turns every run into progress in a dark-fantasy world. Your GPS distance becomes XP, ranks and dungeon floors, alone or with a guild.",
+      "ms": "DarkPace jadikan setiap larian sebagai kemajuan dalam dunia dark fantasy. Jarak GPS anda jadi XP, pangkat dan tingkat dungeon, solo atau bersama guild."
+    },
+    "audience": { "en": "For runners who need a reason to go out again", "ms": "Untuk pelari yang perlukan sebab untuk keluar lagi" },
+    "features": [
+      { "en": "GPS runs earn XP and levels", "ms": "Larian GPS beri XP dan level" },
+      { "en": "Six hunter ranks, from E to S", "ms": "Enam pangkat hunter, dari E hingga S" },
+      { "en": "A 1,000-floor solo dungeon", "ms": "Dungeon solo 1,000 tingkat" },
+      { "en": "Guilds, event quests and rankings", "ms": "Guild, event quest dan ranking" }
+    ],
+    "links": [
+      { "label": { "en": "Open DarkPace", "ms": "Buka DarkPace" }, "url": "https://darkpace.ashmaz.app/", "primary": true }
+    ],
+    "privacy": "https://darkpace.ashmaz.app/privacy"
+  },
+  {
+    "slug": "playoff",
+    "name": "Playoff",
+    "visible": true,
+    "highlight": false,
+    "order": 5,
+    "status": "wip",
+    "platform": "Android",
+    "mockup": "playoff",
+    "accent": "#1F8A93",
+    "category": { "en": "Sports", "ms": "Sukan" },
+    "tagline": { "en": "Run a tournament from one phone", "ms": "Urus kejohanan dari satu telefon" },
+    "summary": {
+      "en": "Playoff builds the brackets, schedules the courts and pairs doubles, then shares live results with players through a link and QR code.",
+      "ms": "Playoff susun bracket, jadualkan gelanggang dan pasangkan beregu, kemudian kongsi keputusan terkini dengan pemain melalui pautan dan kod QR."
+    },
+    "audience": { "en": "For clubs, families and event organisers", "ms": "Untuk kelab, keluarga dan penganjur acara" },
+    "features": [
+      { "en": "Round robin and knockout brackets", "ms": "Bracket round robin dan kalah mati" },
+      { "en": "Court scheduling and doubles pairing", "ms": "Jadual gelanggang dan padanan beregu" },
+      { "en": "Scoring rules for each sport", "ms": "Peraturan mata untuk setiap sukan" },
+      { "en": "Share link and QR code for players to follow", "ms": "Pautan dan kod QR untuk pemain ikuti" }
+    ],
+    "links": [],
+    "privacy": null
+  },
+  {
+    "slug": "vte-toolkit",
+    "name": "VTE Toolkit",
+    "visible": true,
+    "highlight": false,
+    "order": 6,
+    "status": "wip",
+    "platform": "Android",
+    "mockup": "vte",
+    "accent": "#1B4080",
+    "category": { "en": "Healthcare", "ms": "Kesihatan" },
+    "tagline": { "en": "VTE risk scores and drug calculators in your pocket", "ms": "Skor risiko VTE dan kalkulator ubat dalam poket" },
+    "summary": {
+      "en": "VTE Toolkit puts venous thromboembolism risk scores and dosing calculators in one offline app. It is built together with practising doctors and supports, not replaces, clinical judgement.",
+      "ms": "VTE Toolkit kumpulkan skor risiko tromboembolisme vena dan kalkulator dos dalam satu app luar talian. Dibina bersama doktor yang bertugas, untuk menyokong, bukan menggantikan, pertimbangan klinikal."
+    },
+    "audience": { "en": "For healthcare professionals", "ms": "Untuk pengamal kesihatan" },
+    "features": [
+      { "en": "Validated VTE risk scores", "ms": "Skor risiko VTE yang tervalidasi" },
+      { "en": "Drug and dosing calculators", "ms": "Kalkulator ubat dan dos" },
+      { "en": "Works without an internet connection", "ms": "Berfungsi tanpa internet" },
+      { "en": "Built with practising doctors", "ms": "Dibina bersama doktor yang bertugas" }
+    ],
+    "links": [],
+    "privacy": null
+  },
+  {
+    "slug": "ship-ahead",
+    "name": "Ship Ahead",
+    "visible": true,
+    "highlight": false,
+    "order": 7,
+    "status": "wip",
+    "platform": "Android",
+    "mockup": "shipahead",
+    "accent": "#EE7A5F",
+    "category": { "en": "Learning game", "ms": "Permainan pembelajaran" },
+    "tagline": { "en": "Answer, move, and race off the island", "ms": "Jawab, gerak, dan berlumba tinggalkan pulau" },
+    "summary": {
+      "en": "Ship Ahead is a 3D quiz board game. Players answer questions across subjects to move around Volcano Isle and collect three fuel cans before the ship leaves.",
+      "ms": "Ship Ahead ialah permainan papan kuiz 3D. Pemain jawab soalan pelbagai subjek untuk bergerak di Volcano Isle dan kumpul tiga tin minyak sebelum kapal berlepas."
+    },
+    "audience": { "en": "For kids, families and classrooms", "ms": "Untuk kanak-kanak, keluarga dan bilik darjah" },
+    "features": [
+      { "en": "A 3D island board with a minimap", "ms": "Papan pulau 3D dengan peta mini" },
+      { "en": "Questions across several subjects", "ms": "Soalan merentas beberapa subjek" },
+      { "en": "Play against the computer within a time limit", "ms": "Lawan komputer dalam had masa" },
+      { "en": "More maps after Volcano Isle", "ms": "Lebih banyak peta selepas Volcano Isle" }
+    ],
+    "links": [],
+    "privacy": "https://shipahead.ashmaz.app/policy"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "company": "Ashmaz Technologies",
+  "brn": "AS0519321-W",
+  "tagline": "Building trusted digital ecosystems for communities.",
+  "siteUrl": "https://ashmaz.app",
+  "email": {
+    "hello": "hello@ashmaz.app",
+    "support": "support@ashmaz.app"
+  },
+  "whatsapp": {
+    "visible": false,
+    "number": "60197314836"
+  },
+  "founder": {
+    "name": "Asyraf Mazri",
+    "photo": null
+  },
+  "analytics": {
+    "cloudflareToken": ""
+  }
+}
